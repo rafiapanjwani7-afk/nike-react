@@ -1,0 +1,542 @@
+* {
+    margin: 0% auto;
+    padding: 0%;
+    box-sizing: border-box;
+
+}
+
+body{
+    background-color: #e5e5e5;
+}
+
+.myheader {
+    background: #fff9f4;
+    ;
+    overflow-x: hidden;
+    height: auto;
+    width: 100%;
+    flex-wrap: wrap;
+    margin-top: 0%;
+}
+.navbar {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 23px;
+    width: 100%;
+    height: 56px;
+    box-shadow: rgba(0, 0, 0, 0.45) 0px 25px 20px -20px;
+}
+.navbar {
+    margin-top: 0%;
+    background-color: #fff9f4;
+    position: fixed;
+}
+h1 {
+    color: #363958;
+    font-size: larger;
+}
+.nikelogo img {
+    height: 26px;
+    width: 77px;
+    object-fit: cover;
+    margin-top: 7px;
+    padding-left: 30px;
+}
+.nikelogo span {
+    color: #ff8367;
+}
+.nikelogo a {
+    text-decoration: none;
+    color: black;
+    font-size: 26px;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+.nav-link {
+    margin: 10px;
+}
+.nav-link img {
+    margin: 3px;
+    height: 32px;
+    width: 32px;
+    margin-top: -4px;
+    margin-left: 2px;
+}
+.nav-link a {
+    color:black;
+    text-decoration: none;
+    text-transform: capitalize;
+    font-size: 18px;
+    font-weight: 70;
+}
+.nav-link a:hover{
+    color: rgba(0, 0, 0, .7);
+
+}
+.navbar li {
+    display: flex;
+    justify-content: space-between;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+}
+.btnnow {
+    width: 129px;
+    height: 44px;
+    opacity: 1;
+    border-radius: 5px;
+    background-color: #3D4FF3;
+    border: none;
+    color: white;
+    margin: 0%;
+    margin-top: 3vh;
+    margin-left: 8px;
+}
+.container {
+    display: flex;
+    height: 40px;
+    margin-left: 100px;
+    padding-left: 10px;
+}
+.artical {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px;
+    flex-wrap: wrap;
+    margin: 0% auto;
+}
+.lorem {
+    display: flex;
+    flex-direction: column;
+    padding-top: 70px;
+    width: 414px;
+    padding-left: 30px;
+}
+.react {
+    color: #ff8367;
+}
+.col {
+    display: flex;
+}
+.col img {
+    height: 479px;
+    width: 522px;
+}
+.lorem p {
+    margin-top: 3vh;
+    line-height: 3vh;
+}
+h1 {
+    color: #363958;
+    width: 414px;
+    text-transform: uppercase;
+    font-size: 7vh;
+    font-weight: bold;
+    padding: 10px;
+    letter-spacing: 1px;
+    word-spacing: 2px;
+}
+.col {
+    display: flex;
+}
+.cardContainer {
+    width: 80%;
+     margin: 30px auto; 
+     flex-wrap: wrap;
+}
+.card {
+    height: 500px;
+    width: 309px;
+   flex-wrap: wrap;
+    border-radius: 12px;
+    margin: 10px;
+    /* box-shadow: rgba(0, 0, 0, 0.2) 0px 12px 28px 0px, rgba(0, 0, 0, 0.1) 0px 2px 4px 0px, rgba(255, 255, 255, 0.05) 0px 0px 0px 1px inset; */
+    background-color: white;
+    /* display: flex;
+    justify-content: space-between;  */
+}
+.main{
+    position: absolute;
+    left: 60%;
+    top: 300%;
+    display: none;
+}
+ins{
+    text-decoration: none;
+    color: #ff8367;
+    font-size: 4vh;
+    padding: 4vh;
+    padding-right: 20vh;
+    font-weight: bold;
+}
+.card img {
+    /* object-fit: cover; */
+    width: 309px;
+    height: 72%;
+    background-color: #F1F1F1;  
+    flex-wrap: wrap;
+}
+.mlid img{
+    height: 204px;
+    width: 344px;
+   
+}
+.section img{
+    height: 85px;
+    width: 80px;
+}
+.section{
+    width: 464px;
+    height: 144px;
+    display: flex;
+    flex-direction: row;
+    padding: 22px;
+    background-color:white;
+    margin: 1vh;
+    border-radius: 2vh;
+}
+.section div{
+height: 112px;
+width: 289px;
+}
+.cover{
+    width: 80%;
+     display: flex;
+    flex-direction: column; 
+    flex-wrap: wrap;
+    
+}
+article {
+    background-color: #e5e5e5;
+}
+
+span {
+    color: #ff8367;
+}
+
+.buttom {
+    display: flex;
+    justify-content: space-between;
+}
+.cardBody {
+    padding: 15px;
+}
+
+h2{
+    color: #363958;
+    font-size: 6vh;
+    font-weight: 900;
+}
+h3{
+    color: #363958;
+}
+.allCards {
+    display: flex;
+    justify-content:space-between;
+}
+.subscribe{
+    height: 185px;
+    width: 913px;
+}
+.subscribe h2{
+    text-align: center;
+  padding-top: 6vh;
+  padding-bottom: 3vh;
+  text-transform: uppercase;
+  font-size: 4vh;
+  font-weight: 4vh;
+  word-spacing: 2px;
+}
+.subscribe input{
+    height: 44px;
+    width: 767px;
+    padding-left: 2vh;
+    margin-left: 4vh;
+
+}
+.subscribe button{
+    background-color: #3D4FF3;
+    color: #F1F1F1;
+    width: 90px;
+    height: 44px;
+    margin-left: -6px;
+    border: none;
+   font-weight: 900;
+}
+.new{
+    background-color: white;
+    height: 190px;
+    width: 920px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4vh;
+    margin-top: 8vh;
+}
+.footer-items {
+  display: flex;
+  justify-content: space-evenly;
+  margin: 0 auto;
+ 
+  margin-top: 8vh;
+  padding-top: 8vh;
+}
+.footer-items h3 {
+  font-size: 4vh;
+  font-weight: 3vh;
+  color: #363958;
+  margin: 20px 0 10px 0;
+}
+.footer-items ul {
+  list-style: none;
+  margin-bottom: 20px;
+}
+.footer-items li a {
+  color: #232f3e;
+  font-size: 0.875rem;
+  text-decoration: none;
+}
+footer{
+    height: 250px;
+    width: 100%;
+    background-color: white;
+    border-radius: 1vh;
+}
+.copy{
+    text-align: center;
+    padding-top: 4vh;
+}
+.copy h1{
+    color: #232f3e;
+}
+
+/* @media screen and (max-width:1400px) {
+    header{
+        height: auto;
+        width: 80%;
+    }
+   article{
+    height: auto;
+    width: 80%;
+   }
+   footer{
+    height: auto;
+    width: 80%;
+   }
+    
+}
+@media  screen and (max-width:1200px) {
+    .manin{
+        display: none;
+    }
+}
+@media  screen and (max-width:1000px) {
+    .main{
+     display: none;
+    }
+} */
+@media screen and (max-width:992px) {
+    .myheader {
+        height: auto;
+        width: 750px;
+    }
+   .navbar{
+    width: 90%;
+   }
+
+    .nav-link {
+        display: none;
+    }
+
+    .container {
+        display: none;
+    }
+
+    .stelogo {
+        display: flex;
+        justify-content: flex-start;
+        align-items: flex-start;
+    }
+
+    .artical {
+        flex-direction: column-reverse;
+    }
+ article{
+    height: auto;
+    width: 750px;
+ }
+ .section{
+    width: auto;
+ }
+ .new{
+    width: auto;
+ }
+ .subscribe{
+    width: auto;
+ }
+ .subscribe input{
+    width: auto;
+ }
+ .card{
+   flex-wrap: wrap;
+ }
+ .cardContainer{
+    height: auto;
+    width: 750px;
+    flex-wrap: wrap;
+   
+ }
+ footer{
+    width: 750px;
+    height: auto;
+ }
+
+}
+
+@media screen and (max-width:800px) {
+    .myheader {
+        height: auto;
+        width: 500px;
+    }
+    article{
+        width: 500px;
+    }
+    .cardContainer{
+        width: 500px;
+        height: auto;
+    }
+    .section{
+    width: auto;
+ }
+ .new{
+    width: auto;
+ }
+ .subscribe{
+    width: auto;
+ }
+ .subscribe input{
+    width: auto;
+ }
+ .card{
+   flex-wrap: wrap;
+ }
+}
+
+@media screen and (max-width:576px) {
+    .myheader {
+        height: auto;
+        width: 400px;
+    }
+
+    .artical {
+        flex-direction: column-reverse;
+        display: flex;
+
+    }
+
+    .para {
+        text-align: center;
+        width: 300px;
+    }
+
+    .StartedBtn {
+        margin-left: 60px;
+        margin-bottom: 50px;
+    }
+    article{
+        width: 400px;
+    }
+    .cardContainer{
+        width: 400px;
+        height: auto;
+    }
+    footer{
+        width: auto;
+        height: auto;
+    }
+    .section{
+    width: auto;
+ }
+ .new{
+    width: auto;
+ }
+ .subscribe{
+    width: auto;
+ }
+ .subscribe input{
+    width: auto;
+ }
+ .card{
+   flex-wrap: wrap;
+ }
+}
+
+@media screen and (max-width:431px) {
+    .myheader {
+        height: auto;
+        width: auto;
+    }
+
+    .artical {
+        flex-direction: column-reverse;
+        display: flex;
+        align-items: center;
+    }
+
+    .para {
+        text-align: center;
+        width: 300px;
+    }
+
+    .StartedBtn {
+        margin-left: 60px;
+        margin-bottom: 50px;
+    }
+    article{
+        width: auto;
+    }
+    .section{
+    width: auto;
+ }
+ .new{
+    width: auto;
+ }
+ .subscribe{
+    width: auto;
+ }
+ .subscribe input{
+    width: auto;
+ }
+ .card{
+   flex-wrap: wrap;
+ }
+}
+
+@media screen and (max-width:300px) {
+    .myheader {
+        height: auto;
+        width: auto;
+    }
+    article{
+        width: auto;
+    }
+    .section{
+    width: auto;
+ }
+ .new{
+    width: auto;
+ }
+ .subscribe{
+    width: auto;
+ }
+ .subscribe input{
+    width: auto;
+ }
+ .card{
+   flex-wrap: wrap;
+ }
+
+}
